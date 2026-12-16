@@ -1,39 +1,21 @@
-<div align="center">
-  <img alt="Muhammed Thaha Uwais GitHub Profile Hero" src="./dark.svg">
-</div>
+![Muhammed Thaha Uwais — QA automation and data analytics, with an ASCII self-portrait](./dark.svg)
 
-<br />
+[LinkedIn](https://www.linkedin.com/in/muhammed-thaha-uwais/) · [muhammedthahauwais@gmail.com](mailto:muhammedthahauwais@gmail.com)
 
-### 💫 About Me:
+I build browser tests and API monitoring tools. My latest QA experiment started with a question ? can a test fix its own locator when someone renames a button?
 
-I'm Muhammed Thaha Uwais.
+## Selected projects
 
-I love creating new things. ⚡
+| Project | What I built |
+| :--- | :--- |
+| [QA Test Healer](https://github.com/Muhammedthwaha/ai-powered-qa-test-healer) | A Playwright framework that asks Gemini for a replacement when a locator fails, so the test can retry during the same run. |
+| [Endpoint Guard](https://github.com/Muhammedthwaha/endpoint-guard) | A dashboard that checks API health automatically and shows the latest status of each endpoint. |
+| [Khutba Connect](https://github.com/Muhammedthwaha/Khutba_Connect) | A live translation system that takes speech from an imam’s microphone and displays multilingual translations on smart TVs during Friday sermons. |
 
-Turning imagination into reality 🚀
+## Data analytics
 
----
+Explore my [SQL queries](https://github.com/Muhammedthwaha/SQL-Projects), [Python analyses](https://github.com/Muhammedthwaha/Python_projects), and [Power BI dashboards](https://github.com/Muhammedthwaha/Power-BI-Projects).
 
-### 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammed-thaha-uwais/) [![Gmail](https://img.shields.io/badge/Gmail-%23D14836.svg?logo=gmail&logoColor=white)](mailto:muhammedthahauwais@gmail.com)
+**Testing and web** · Playwright, JavaScript, Node.js, HTML, CSS
 
-### 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![SQL](https://img.shields.io/badge/sql-%231572B6.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Playwright](https://img.shields.io/badge/playwright-%232EAD33.svg?style=for-the-badge&logo=playwright&logoColor=white)
-
----
-
-### 📊 GitHub Stats:
-
-<br />
-
-### ✍️ Random Dev Quote
-
-> "Innovation distinguishes between a leader and a follower."
-> 
-> — Steve Jobs
-
-<br />
-
-### 🚀 Top Contributed Repo
+**Analysis and reporting** · Python, pandas, NumPy, SQL, Excel, Power BI, Tableau
