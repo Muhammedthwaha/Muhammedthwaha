@@ -12,35 +12,10 @@ I work across **IT support**, **software testing**, and **data analytics**, from
 
 [![Khutba Connect — Speech from an imam’s microphone appears on smart TVs as live translations during Friday sermons.](./speech.svg)](https://github.com/Muhammedthwaha/Khutba_Connect)
 
-## Data analytics
+## 📊 Data analytics
 
-<p align="center">
-  <a href="https://github.com/Muhammedthwaha/SQL-Projects"><img src="./sql.svg" width="32%" alt="SQL — Remove duplicates, standardize fields, and compare trends across categories."></a>
-  <a href="https://github.com/Muhammedthwaha/Python_projects"><img src="./python.svg" width="32%" alt="Python — Explore data with pandas and NumPy, then visualize patterns in notebooks."></a>
-  <a href="https://github.com/Muhammedthwaha/Power-BI-Projects"><img src="./powerbi.svg" width="32%" alt="Power BI — Shape data in Power Query and build interactive dashboards with DAX measures."></a>
-</p>
-
-<details>
-<summary>How I use these tools</summary>
-
-- **[SQL](https://github.com/Muhammedthwaha/SQL-Projects)** — Remove duplicates, standardize fields, and compare trends across categories.
-- **[Python](https://github.com/Muhammedthwaha/Python_projects)** — Explore data with pandas and NumPy, then visualize patterns in notebooks.
-- **[Power BI](https://github.com/Muhammedthwaha/Power-BI-Projects)** — Shape data in Power Query and build interactive dashboards with DAX measures.
-
-</details>
-## Data analytics
-
-<p align="center">
-  <a href="https://github.com/Muhammedthwaha/SQL-Projects"><img src="./sql.svg" width="32%" alt="SQL — Remove duplicates, standardize fields, and compare trends across categories."></a>
-  <a href="https://github.com/Muhammedthwaha/Python_projects"><img src="./python.svg" width="32%" alt="Python — Explore data with pandas and NumPy, then visualize patterns in notebooks."></a>
-  <a href="https://github.com/Muhammedthwaha/Power-BI-Projects"><img src="./powerbi.svg" width="32%" alt="Power BI — Shape data in Power Query and build interactive dashboards with DAX measures."></a>
-</p>
-
-<details>
-<summary>How I use these tools</summary>
-
-- **[SQL](https://github.com/Muhammedthwaha/SQL-Projects)** — Remove duplicates, standardize fields, and compare trends across categories.
-- **[Python](https://github.com/Muhammedthwaha/Python_projects)** — Explore data with pandas and NumPy, then visualize patterns in notebooks.
-- **[Power BI](https://github.com/Muhammedthwaha/Power-BI-Projects)** — Shape data in Power Query and build interactive dashboards with DAX measures.
-
-</details>
+| Explore | What I do |
+| :---: | :--- |
+| [<img src="https://api.iconify.design/mdi/database.svg?color=%2358a6ff" height="30" alt="SQL">](https://github.com/Muhammedthwaha/SQL-Projects) | Remove duplicates, standardize fields, and compare trends across categories. |
+| [<img src="https://api.iconify.design/logos/python.svg" height="24" alt="Python">](https://github.com/Muhammedthwaha/Python_projects) | Explore datasets with pandas and NumPy, then visualize patterns in notebooks. |
+| [<img src="https://api.iconify.design/logos/microsoft-power-bi.svg" height="25" alt="Power BI">](https://github.com/Muhammedthwaha/Power-BI-Projects) | Shape data in Power Query and build interactive dashboards with DAX measures. |
