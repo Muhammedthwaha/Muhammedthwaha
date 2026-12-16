@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="142" viewBox="0 0 880 142">
+<title>Endpoint Guard — API monitoring</title>
+<rect x="1" y="1" width="878" height="140" rx="18" fill="#0b1519" stroke="#90c8ff" stroke-opacity=".35"/>
+<g stroke="#90c8ff" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="24" y="35" width="72" height="72" rx="19" fill="#90c8ff" fill-opacity=".09" stroke="none"/>
+<path transform="translate(36 47)" d="M3 24h10l6-16 9 32 6-16h11"/>
+<path d="M826 50l19-19m-17 0h17v17"/>
+</g>
+<g font-family="Arial,sans-serif">
+<text x="122" y="47" font-size="31" font-weight="bold" fill="#90c8ff">Endpoint Guard</text>
+<text x="789" y="45" text-anchor="end" font-size="19" fill="#90c8ff" font-family="monospace">API monitoring</text>
+<text x="122" y="84" font-size="23" fill="#e1e9ec">Automated checks track API health. A live dashboard<tspan x="122" dy="30">shows which endpoints need attention.</tspan></text>
+</g></svg>
