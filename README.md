@@ -12,10 +12,10 @@ I work across **IT support**, **software testing**, and **data analytics**, from
 
 [![Khutba Connect — Speech from an imam’s microphone appears on smart TVs as live translations during Friday sermons.](./speech.svg)](https://github.com/Muhammedthwaha/Khutba_Connect)
 
-## 📊 Data analytics
+## <img src="https://api.iconify.design/lucide/chart-no-axes-combined.svg?color=%235eead4" height="26" align="absmiddle" alt=""> Data analytics
 
 | Explore | What I do |
-| :---: | :--- |
-| [<img src="https://api.iconify.design/mdi/database.svg?color=%2358a6ff" height="30" alt="SQL">](https://github.com/Muhammedthwaha/SQL-Projects) | Remove duplicates, standardize fields, and compare trends across categories. |
-| [<img src="https://api.iconify.design/logos/python.svg" height="24" alt="Python">](https://github.com/Muhammedthwaha/Python_projects) | Explore datasets with pandas and NumPy, then visualize patterns in notebooks. |
-| [<img src="https://api.iconify.design/logos/microsoft-power-bi.svg" height="25" alt="Power BI">](https://github.com/Muhammedthwaha/Power-BI-Projects) | Shape data in Power Query and build interactive dashboards with DAX measures. |
+| :--- | :--- |
+| [<img src="https://api.iconify.design/mdi/database.svg?color=%2358a6ff" height="30" align="absmiddle" alt="">&nbsp;SQL](https://github.com/Muhammedthwaha/SQL-Projects) | Remove duplicates, standardize fields, and compare trends across categories. |
+| [<img src="https://api.iconify.design/logos/python.svg" height="24" align="absmiddle" alt="">&nbsp;Python](https://github.com/Muhammedthwaha/Python_projects) | Explore datasets with pandas and NumPy, then visualize patterns in notebooks. |
+| [<img src="https://api.iconify.design/logos/microsoft-power-bi.svg" height="25" align="absmiddle" alt="">&nbsp;Power&nbsp;BI](https://github.com/Muhammedthwaha/Power-BI-Projects) | Shape data in Power Query and build interactive dashboards with DAX measures. |
