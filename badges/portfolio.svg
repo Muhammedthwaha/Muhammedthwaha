@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="34" viewBox="0 0 120 34">
+  <title>Portfolio</title>
+  <rect width="120" height="34" rx="7" fill="#076958"/>
+  <g transform="translate(16 7)" stroke="white" stroke-width="1.6" stroke-linejoin="round" fill="none"><circle cx="10" cy="10" r="8"/><ellipse cx="10" cy="10" rx="3.5" ry="8"/><path d="M2 10h16"/></g>
+  <text x="43" y="22" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="white">Portfolio</text>
+</svg>

@@ -1,6 +1,6 @@
 ![Muhammed Thaha Uwais — animated ASCII portrait](./dark.svg)
 
-[<img src="https://img.shields.io/badge/Portfolio%20%E2%86%97-076958?style=flat-square" height="24" align="absmiddle" alt="Portfolio ↗">](https://muhammedthwaha.github.io/) · [LinkedIn](https://www.linkedin.com/in/muhammed-thaha-uwais/) · [muhammedthahauwais@gmail.com](mailto:muhammedthahauwais@gmail.com)
+<a href="https://muhammedthwaha.github.io/"><img src="./badges/portfolio.svg" alt="Portfolio" height="34"></a>&nbsp; <a href="https://www.linkedin.com/in/muhammed-thaha-uwais/"><img src="./badges/linkedin.svg" alt="LinkedIn" height="34"></a>&nbsp; <a href="mailto:muhammedthahauwais@gmail.com"><img src="./badges/email.svg" alt="Email muhammedthahauwais@gmail.com" height="34"></a>
 
 I work across **IT support**, **software testing**, and **data analytics**, from troubleshooting user issues to automating browser tests and building dashboards.
 
